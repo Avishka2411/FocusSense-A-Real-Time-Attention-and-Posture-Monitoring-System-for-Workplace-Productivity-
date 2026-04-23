@@ -1,0 +1,70 @@
+{
+  "attention_thresholds": {
+    "head_tilt_normal": 50,
+    "head_tilt_extreme": 60,
+    "reading_tolerance": 30,
+    "brief_distraction_seconds": 4
+  },
+  "posture_analysis": {
+    "slouch_threshold": 140,
+    "baseline_deviation_threshold": 25,
+    "calibration_frames": 30
+  },
+  "movement_analysis": {
+    "typing_tolerance": 0.25,
+    "movement_threshold": 0.1,
+    "excessive_movement_threshold": 0.15,
+    "fidgeting_threshold": 0.08
+  },
+  "scoring": {
+    "typing_activity_bonus": 8,
+    "reading_position_bonus": 5,
+    "default_work_score": 75,
+    "excellent_threshold": 70,
+    "moderate_threshold": 50
+  },
+  "performance": {
+    "gui_update_interval_ms": 500,
+    "max_history_hours": 2,
+    "data_retention_days": 30,
+    "auto_optimization": true
+  },
+  "camera": {
+    "device_id": 0,
+    "width": 640,
+    "height": 480,
+    "fps": 30
+  },
+  "work_scenarios": {
+    "programming": {
+      "typing_tolerance": 0.2,
+      "head_tilt_normal": 40,
+      "typing_activity_bonus": 8,
+      "movement_threshold": 0.15
+    },
+    "reading": {
+      "head_tilt_normal": 45,
+      "reading_tolerance": 35,
+      "reading_position_bonus": 5,
+      "movement_threshold": 0.08
+    },
+    "meetings": {
+      "head_tilt_normal": 25,
+      "movement_threshold": 0.06,
+      "excessive_movement_threshold": 0.15,
+      "brief_distraction_seconds": 2
+    },
+    "studying": {
+      "head_tilt_normal": 30,
+      "reading_tolerance": 30,
+      "brief_distraction_seconds": 4,
+      "movement_threshold": 0.1
+    }
+  },
+  "metadata": {
+    "created": "2025-08-13T16:07:24.409141",
+    "version": "1.0",
+    "last_updated": "2026-03-17T10:05:10.612036",
+    "current_scenario": "studying"
+  }
+}
